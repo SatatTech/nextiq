@@ -1,0 +1,23 @@
+{
+ "app": "nextiq",
+ "creation": "2026-11-30 00:00:00",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "contacts-cards-soft",
+   "link_to": "NextIQ",
+   "link_type": "Sidebar",
+   "title": "NextIQ"
+  }
+ ],
+ "modified": "2026-11-30 00:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "nextiq",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}
