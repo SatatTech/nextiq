@@ -22,7 +22,7 @@ add_to_apps_screen = [
 		"name": "nextiq",
 		"logo": "/assets/nextiq/images/icon.svg",
 		"title": "NextIQ",
-		"route": "/desk/card-scan-log",
+		"route": "/desk/nextiq",
 	}
 ]
 
